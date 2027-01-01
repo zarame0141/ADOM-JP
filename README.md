@@ -1,8 +1,12 @@
-# ADOM 日本語化パッチ 第8版
+# ADOM 日本語化パッチ 第9版
 
 Windows Steam版 ADOM（Ancient Domains of Mystery）3.3.4 用の非公式日本語化パッチです。ゲーム本体は別途必要です。
 
-[紹介・スクリーンショット](https://zarame0141.github.io/ADOM-JP/) ｜ [第8版 ZIP をダウンロード](https://github.com/zarame0141/ADOM-JP/releases/download/r8/ADOM-Steam-3.3.4-JP.zip) ｜ [Steam](https://store.steampowered.com/app/333300/)
+[紹介・スクリーンショット](https://zarame0141.github.io/ADOM-JP/) ｜ [第9版 ZIP をダウンロード](https://github.com/zarame0141/ADOM-JP/releases/download/r9/ADOM-Steam-3.3.4-JP.zip) ｜ [Steam](https://store.steampowered.com/app/333300/)
+
+## 第9版の変更点
+
+辞書に172件を追加しました。話者の口調や番号付きの依頼、射撃、背後攻撃、防具を貫く会心の一撃、装備の腐食、死因などの表示を改善しました。
 
 ## 導入方法
 
@@ -19,4 +23,4 @@ Windows Steam版 ADOM（Ancient Domains of Mystery）3.3.4 用の非公式日本
 
 同梱フォントは Noto Sans JP（SIL Open Font License 1.1）。ライセンスは ADOM_JP/FONT-LICENSE.txt に収録しています。ゲームと画面の権利は各権利者に帰属します。
 
-SHA-256 `e27a460f7fccea4255ef311e108ae09710762853e1e545ddb526c402c0314879`
+SHA-256 `66994a0b18316e869ba24b9dfbeb98e1105d86acb29ee2b07adb924f3492b377`
